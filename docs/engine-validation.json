@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "project": "Glitch Gremlins",
+  "verifiedDate": "2026-12-30",
+  "dateTimezone": "America/New_York",
+  "environment": {
+    "node": "v24.24.0",
+    "browser": "Chromium",
+    "browserVersion": "158.0.8127.0",
+    "headless": true,
+    "workers": 6,
+    "browserArguments": [
+      "--no-sandbox",
+      "--disable-dev-shm-usage"
+    ],
+    "webSecurityEnabled": true
+  },
+  "method": {
+    "compilation": "Actual learner virtual-file projects compiled with esbuild and the same project resolver, React shims, and loop instrumentation used by the browser compiler.",
+    "execution": "Compiled learner programs executed in opaque-origin browser iframes with allow-scripts allow-forms; real DOM interactions, virtual timers, seeded mock transports, and invariant checkers.",
+    "sourceInspectionForGrading": false,
+    "frameworks": [
+      "React + TypeScript",
+      "Vanilla TypeScript"
+    ],
+    "standardInvariantCount": 25,
+    "referenceSeedPattern": "release-0 through release-999",
+    "brokenStarterSeedPattern": "broken-0 through broken-19"
+  },
+  "referenceGate": {
+    "startedAtUtc": "2026-12-31T03:06:01.197Z",
+    "wallTimeMs": 393095.58,
+    "variants": 16,
+    "seedsPerVariant": 1000,
+    "executions": 16000,
+    "passed": 16000,
+    "failed": 0,
+    "maximumMeasuredCheckRuntimeMs": 9775,
+    "perVariant": [
+      {
+        "challengeId": "echo",
+        "template": "react",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 9700,
+        "meanDurationMs": 39
+      },
+      {
+        "challengeId": "echo",
+        "template": "vanilla",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 9707,
+        "meanDurationMs": 32
+      },
+      {
+        "challengeId": "once-only",
+        "template": "react",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 9700,
+        "meanDurationMs": 34
+      },
+      {
+        "challengeId": "once-only",
+        "template": "vanilla",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 9700,
+        "meanDurationMs": 30
+      },
+      {
+        "challengeId": "last-word",
+        "template": "react",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 9775,
+        "meanDurationMs": 39
+      },
+      {
+        "challengeId": "last-word",
+        "template": "vanilla",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 9752,
+        "meanDurationMs": 31
+      },
+      {
+        "challengeId": "leap-of-faith",
+        "template": "react",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 440,
+        "meanDurationMs": 32
+      },
+      {
+        "challengeId": "leap-of-faith",
+        "template": "vanilla",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 274,
+        "meanDurationMs": 25
+      },
+      {
+        "challengeId": "gossip-tabs",
+        "template": "react",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 409,
+        "meanDurationMs": 45
+      },
+      {
+        "challengeId": "gossip-tabs",
+        "template": "vanilla",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 436,
+        "meanDurationMs": 37
+      },
+      {
+        "challengeId": "tunnel-mode",
+        "template": "react",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 492,
+        "meanDurationMs": 62
+      },
+      {
+        "challengeId": "tunnel-mode",
+        "template": "vanilla",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 507,
+        "meanDurationMs": 48
+      },
+      {
+        "challengeId": "the-firehose",
+        "template": "react",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 433,
+        "meanDurationMs": 48
+      },
+      {
+        "challengeId": "the-firehose",
+        "template": "vanilla",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 282,
+        "meanDurationMs": 34
+      },
+      {
+        "challengeId": "all-together-now",
+        "template": "react",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 703,
+        "meanDurationMs": 55
+      },
+      {
+        "challengeId": "all-together-now",
+        "template": "vanilla",
+        "seeds": 1000,
+        "passed": 1000,
+        "maxDurationMs": 426,
+        "meanDurationMs": 46
+      }
+    ]
+  },
+  "brokenStarterGate": {
+    "startedAtUtc": "2026-12-31T03:12:56.947Z",
+    "wallTimeIncludingThreeProbeTestsMs": 15944.657,
+    "variants": 16,
+    "seedsPerVariant": 20,
+    "executions": 320,
+    "correctlyRejected": 320,
+    "unexpectedPasses": 0,
+    "everyFailureHasLinkedDomSnapshot": true,
+    "perVariant": [
+      {
+        "challengeId": "echo",
+        "template": "react",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 93,
+        "meanDurationMs": 23
+      },
+      {
+        "challengeId": "echo",
+        "template": "vanilla",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 39,
+        "meanDurationMs": 17
+      },
+      {
+        "challengeId": "once-only",
+        "template": "react",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 101,
+        "meanDurationMs": 22
+      },
+      {
+        "challengeId": "once-only",
+        "template": "vanilla",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 78,
+        "meanDurationMs": 15
+      },
+      {
+        "challengeId": "last-word",
+        "template": "react",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 89,
+        "meanDurationMs": 24
+      },
+      {
+        "challengeId": "last-word",
+        "template": "vanilla",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 56,
+        "meanDurationMs": 19
+      },
+      {
+        "challengeId": "leap-of-faith",
+        "template": "react",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 72,
+        "meanDurationMs": 23
+      },
+      {
+        "challengeId": "leap-of-faith",
+        "template": "vanilla",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 42,
+        "meanDurationMs": 17
+      },
+      {
+        "challengeId": "gossip-tabs",
+        "template": "react",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 51,
+        "meanDurationMs": 19
+      },
+      {
+        "challengeId": "gossip-tabs",
+        "template": "vanilla",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 52,
+        "meanDurationMs": 14
+      },
+      {
+        "challengeId": "tunnel-mode",
+        "template": "react",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 69,
+        "meanDurationMs": 29
+      },
+      {
+        "challengeId": "tunnel-mode",
+        "template": "vanilla",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 89,
+        "meanDurationMs": 25
+      },
+      {
+        "challengeId": "the-firehose",
+        "template": "react",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 61,
+        "meanDurationMs": 17
+      },
+      {
+        "challengeId": "the-firehose",
+        "template": "vanilla",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 39,
+        "meanDurationMs": 13
+      },
+      {
+        "challengeId": "all-together-now",
+        "template": "react",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 68,
+        "meanDurationMs": 22
+      },
+      {
+        "challengeId": "all-together-now",
+        "template": "vanilla",
+        "seeds": 20,
+        "correctlyRejected": 20,
+        "maxDurationMs": 45,
+        "meanDurationMs": 19
+      }
+    ]
+  },
+  "regressionChecks": {
+    "fixedReferenceCases": 16,
+    "fixedKnownBadCases": 16,
+    "isolationProbe": "Passed: parent DOM inaccessible, opaque frame, outside fetch denied, dynamic Function blocked by CSP.",
+    "loopProbe": "Passed: an instrumented infinite loop stops with a readable budget error and the host remains responsive.",
+    "manualPeerProbe": "Passed: two manual peer edits in the same virtual tick create two distinct operations.",
+    "uniqueBrowserRegressionTestsPassed": 35,
+    "engineUnitTestsPassed": 18,
+    "deterministicBackendSchedulePairs": 1000
+  },
+  "limits": [
+    "The browser execution gate was run in headless Chromium 158. Firefox, Safari/WebKit, and the Edge application were not executed in this environment.",
+    "Runtime timing includes mounting and checking the learner program. It excludes browser launch, dependency downloads, and compilation. The shared validation host also performed other project work during the gate.",
+    "The seed fixes the fault schedule and event order; it does not promise identical rendering or frame timing.",
+    "Remote peers and page reload durability are explicit deterministic models. Reload replaces the learner root and runtime resources while preserving modeled durable storage and server state.",
+    "Cooperative code guards and a watchdog are not a guarantee of operating-system process isolation or safe execution of intentionally hostile programs.",
+    "After the reference gate, the manual-only peer-action ID path changed from virtual time to a monotonic counter. The seeded checker path did not change; the targeted preview regression passed on the final runner."
+  ],
+  "reproduction": {
+    "referenceGate": "SEED_COUNT=1000 npx playwright test tests/e2e/seed-sweep.spec.ts --grep \"reference seed release gate\"",
+    "brokenStarters": "STARTER_SEED_COUNT=20 npx playwright test tests/e2e/seed-sweep.spec.ts --grep \"known-bad seed release gate\"",
+    "regressions": "npx playwright test tests/e2e/runner.spec.ts tests/e2e/runner-isolation.spec.ts",
+    "units": "npx vitest run tests/engine"
+  }
+}

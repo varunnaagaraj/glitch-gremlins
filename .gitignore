@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.next-*/
+dist/
+.vercel/
+.env*
+!.env.example
+!.env.local.example
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+.test-runtime/
+.qa/
+apps/web/public/runtime/
+.DS_Store

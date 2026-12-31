@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' blob:; style-src 'unsafe-inline'; img-src data: blob:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
+    />
+    <title>Glitch Gremlins · isolated preview</title>
+    <style>
+      html {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          14px/1.5 system-ui,
+          sans-serif;
+        color: #273326;
+        background: #fbfcf8;
+      }
+      #root {
+        min-height: 160px;
+        padding: 24px;
+      }
+      #gg-context {
+        padding: 8px 14px;
+        border-bottom: 1px solid #e4e8de;
+        font:
+          11px/1.5 ui-monospace,
+          monospace;
+        color: #68745f;
+        background: #f3f6ee;
+      }
+      #gg-context:empty {
+        display: none;
+      }
+      button,
+      input,
+      textarea {
+        font: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="gg-context" role="note"></div>
+    <main id="root"><p style="color: #7c8774">Preparing your isolated preview…</p></main>
+    <script src="/vendor.js" crossorigin="anonymous"></script>
+    <script src="/runner.js" crossorigin="anonymous"></script>
+  </body>
+</html>

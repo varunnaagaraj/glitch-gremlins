@@ -1,0 +1,9 @@
+{
+  "name": "@glitch-gremlins/compiler",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/client.ts"
+  }
+}

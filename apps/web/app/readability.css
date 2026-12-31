@@ -1,0 +1,637 @@
+/*
+ * Readability layer. Keep the cream/sage palette and compact workbench while
+ * giving prose and labels enough contrast at every responsive breakpoint.
+ * Import after globals.css so narrow-screen rules cannot shrink useful text.
+ */
+:root {
+  --muted: #5b6852;
+  --readable-muted: #5b6852;
+  --readable-green: #4e603c;
+  --readable-amber: #805831;
+  --readable-purple: #6c507e;
+  --readable-on-dark: #b8caaa;
+}
+
+/* Informational text on white, cream, and pale sage surfaces. */
+.eyebrow,
+.sidebar-label,
+.nav-item,
+.chapter-nav-item,
+.chapter-number,
+.sidebar-note > span:last-child,
+.sidebar-version,
+.breadcrumb-root,
+.local-indicator,
+.site-footer,
+.hero-copy > p,
+.hero-footnote,
+.floating-tag,
+.art-coordinate,
+.stats-strip > div,
+.next-chapter .eyebrow,
+.next-chapter p,
+.next-meta,
+.section-heading .eyebrow,
+.chapter-count,
+.filter-tabs button,
+.filter-tabs button > span,
+.chapter-search,
+.difficulty,
+.card-number,
+.card-description,
+.concept-tags > span,
+.card-footer > div,
+.learning-note p,
+.learning-note > a,
+.back-link,
+.workbench-header > div > p,
+.chapter-pagination small,
+.seed-control > span,
+.seed-control input,
+.save-status,
+.learning-tabs > button,
+.learning-tabs > button > span,
+.learning-panel-body > p,
+.invariant-brief > span,
+.invariant-brief p,
+.hint-button,
+.hint-button > small,
+.hint p,
+.solution-link,
+.task-step,
+.task-item > span:last-child > span:last-child,
+.method-tag,
+.api-endpoint pre,
+.preview-address,
+.preview-mode,
+.preview-placeholder p,
+.preview-loading,
+.preview-footer,
+.preview-actions > span,
+.preview-actions > button,
+.gremlin-panel-heading > div,
+.gremlin-panel-heading > div > span,
+.gremlin-panel-heading > p,
+.gremlin-switch strong,
+.gremlin-switch small,
+.gremlin-switch:not(.on) strong,
+.first-check-note,
+.first-check-note strong,
+.first-check-note p,
+.check-row p,
+.results-footer,
+.results-footer .text-link,
+.quiet-pill,
+.timeline-empty,
+.timeline-empty strong,
+.timeline-empty p,
+.timeline-lane > span,
+.scrubber-row > span,
+.scrubber-row small,
+.event-filters > button,
+.event-row,
+.event-row time,
+.inspector-tabs > button,
+.event-detail-content p,
+.event-time,
+.debrief-panel > .eyebrow,
+.debrief-panel > p,
+.debrief-panel details p,
+.takeaways p,
+.modal-body > p,
+.solution-intro p,
+.solution-intro .muted,
+.form-label,
+.document-hero > p,
+.guide-card > span,
+.guide-card p,
+.guide-step p,
+.guide-callout p,
+.shortcut-table th,
+.shortcut-table td,
+.shortcut-table kbd,
+.faq-item p,
+.about-license p,
+.inline-note,
+.progress-stat > strong > small,
+.progress-stat p,
+.progress-chapter-row p,
+.progress-chapter-row > span:not(.chapter-icon),
+.history-row p,
+.history-row > time,
+.backup-panel p,
+.reset-progress > button,
+.backup-message {
+  color: var(--readable-muted);
+}
+
+.small-note {
+  color: var(--readable-muted) !important;
+  font-size: 12px !important;
+}
+
+.chapter-search input::placeholder,
+.form-label input::placeholder {
+  color: #65715b;
+  opacity: 1;
+}
+
+/* Semantic hues stay distinct, with readable text on their tinted surfaces. */
+.tag-success,
+.passed-label,
+.completed-pill,
+.next-chapter-label > span,
+.hint summary,
+.gremlin-panel-heading h3,
+.passed .results-summary p,
+.passed .eyebrow,
+.passed .results-summary code,
+.check-verdict,
+.tiny-button,
+.event-filters > button.selected,
+.inspector-tabs > .selected,
+.event-lane-pill,
+.debrief-panel summary,
+.faq-item summary,
+.guide-callout strong {
+  color: var(--readable-green);
+}
+
+.difficulty-intermediate,
+.compile-error > div,
+.compile-error pre,
+.compile-error .tiny-button,
+.compiler-warnings,
+.results-summary .eyebrow,
+.results-summary p,
+.results-summary code,
+.failed > .check-verdict,
+.violation-button,
+.event-row.error,
+.backup-message.error {
+  color: var(--readable-amber);
+}
+
+.difficulty-advanced,
+.difficulty-boss,
+.boss-card .concept-tags > span {
+  color: var(--readable-purple);
+}
+
+.form-error {
+  color: var(--readable-amber) !important;
+  font-size: 12px !important;
+}
+
+.passed .results-summary .eyebrow {
+  color: var(--readable-green);
+}
+
+.progress-card-top,
+.progress-card .eyebrow,
+.progress-big > span,
+.progress-big > small,
+.progress-card > p,
+.progress-card > a,
+.editor-heading > span,
+.editor-icon-button,
+.file-tabs button,
+.editor-statusbar,
+.editor-statusbar i,
+.editor-loading,
+.solution-file-tabs button {
+  color: var(--readable-on-dark);
+}
+
+.file-tabs button.active,
+.solution-file-tabs button.selected {
+  color: #d4e9ac;
+}
+
+/* Prose and interactive controls retain a readable floor on small screens. */
+.nav-item,
+.chapter-nav-item,
+.hero-copy > p,
+.next-chapter p,
+.card-description,
+.learning-note p,
+.workbench-header > div > p,
+.learning-panel-body > p,
+.invariant-brief h4,
+.invariant-brief p,
+.hint-button,
+.hint summary,
+.hint p,
+.task-item strong,
+.task-item > span:last-child > span:last-child,
+.stretch-block h4,
+.stretch-block p,
+.api-endpoint p,
+.ui-contract strong,
+.ui-contract p,
+.preview-placeholder p,
+.gremlin-switch strong,
+.compile-error > div,
+.compile-error pre,
+.compiler-warnings,
+.first-check-note strong,
+.first-check-note p,
+.results-summary p,
+.check-row strong,
+.check-row p,
+.timeline-empty strong,
+.timeline-empty p,
+.event-row,
+.event-detail-content h4,
+.event-detail-content p,
+.debrief-panel > p,
+.debrief-panel summary,
+.debrief-panel details p,
+.takeaways p,
+.modal-body > p,
+.solution-intro p,
+.document-hero > p,
+.document-section > p,
+.guide-card p,
+.guide-step p,
+.guide-callout p,
+.shortcut-table td,
+.faq-item summary,
+.faq-item p,
+.about-license p,
+.inline-note,
+.progress-stat p,
+.progress-chapter-row p,
+.history-row,
+.history-row strong,
+.history-row p,
+.backup-panel p,
+.backup-message {
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.hero-copy > p,
+.learning-panel-body > p,
+.debrief-panel > p,
+.document-hero > p,
+.document-section > p,
+.modal-body > p,
+.solution-intro p {
+  font-size: 13px;
+}
+
+.button-small,
+.hero-actions .button,
+.hero-actions .text-link,
+.learning-panel-body .button,
+.modal-actions .button,
+.backup-actions .button,
+.workbench-toolbar .button,
+.template-select select,
+.seed-control input,
+.chapter-search input,
+.learning-tabs > button,
+.hint-button,
+.form-label,
+.form-label input,
+.filter-tabs button {
+  font-size: 12px;
+}
+
+/* Compact metadata is secondary, but still useful information. */
+.eyebrow,
+.hero-copy > .eyebrow,
+.next-chapter .eyebrow,
+.progress-card .eyebrow,
+.section-heading .eyebrow,
+.workbench-title .eyebrow,
+.learning-panel-body > .eyebrow,
+.invariants-intro > .eyebrow,
+.stretch-block > .eyebrow,
+.results-summary .eyebrow,
+.debrief-panel > .eyebrow,
+.document-hero .eyebrow,
+.progress-stat .eyebrow,
+.sidebar-label,
+.nav-item.small,
+.chapter-number,
+.sidebar-note > span:last-child,
+.sidebar-version,
+.breadcrumbs,
+.local-indicator,
+.site-footer,
+.hero-footnote,
+.floating-tag,
+.tag-latency,
+.tag-error,
+.tag-success,
+.art-coordinate,
+.stats-strip > div,
+.stats-strip > div:last-child strong,
+.next-meta,
+.next-chapter-label > span,
+.progress-big > small,
+.progress-card > p,
+.progress-card > a,
+.chapter-count,
+.filter-tabs button > span,
+.difficulty,
+.card-number,
+.concept-tags > span,
+.card-footer > div,
+.passed-label,
+.learning-note > a,
+.back-link,
+.chapter-pagination small,
+.completed-pill,
+.seed-control > span,
+.save-status,
+.run-checks kbd,
+.learning-tabs > button > span,
+.invariant-brief > span,
+.hint-button > small,
+.solution-link,
+.task-step,
+.method-tag,
+.api-endpoint > code,
+.api-endpoint pre,
+.ui-contract code,
+.editor-heading > span,
+.file-tabs button,
+.editor-statusbar,
+.panel-heading h3,
+.preview-address,
+.preview-mode,
+.preview-footer,
+.preview-actions > span,
+.gremlin-panel-heading h3,
+.gremlin-panel-heading > div > span,
+.gremlin-panel-heading > p,
+.gremlin-switch small,
+.compiler-warnings pre,
+.first-check-note kbd,
+.results-summary code,
+.tiny-button,
+.check-verdict,
+.results-footer,
+.results-footer .text-link,
+.quiet-pill,
+.timeline-lane > span,
+.scrubber-row > span,
+.scrubber-row small,
+.event-filters > button,
+.event-row time,
+.inspector-tabs > button,
+.event-lane-pill,
+.event-time,
+.solution-intro .muted,
+.solution-file-tabs button,
+.guide-card > span,
+.shortcut-table th,
+.shortcut-table kbd,
+.progress-chapter-row > span:not(.chapter-icon),
+.history-row > code,
+.history-row > time,
+.reset-progress > button,
+.code-block {
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.code-block,
+.api-endpoint pre,
+.compiler-warnings pre,
+.solution-intro .muted,
+.gremlin-panel-heading > p,
+.progress-card > p,
+.progress-card > a,
+.preview-actions > button {
+  font-size: 12px;
+}
+
+.run-checks kbd {
+  opacity: 0.8;
+}
+
+.learning-tabs {
+  padding-inline: 6px;
+}
+
+.learning-tabs > button {
+  flex: 1;
+  justify-content: center;
+  padding: 12px 5px;
+}
+
+.code-editor .cm-editor,
+.solution-editor .cm-editor {
+  font-size: 12px;
+}
+
+.code-editor .cm-editor .cm-gutters,
+.solution-editor .cm-editor .cm-gutters {
+  color: #a6b89b;
+  font-size: 11px;
+}
+
+/* Allow larger text to wrap rather than silently clipping metadata. */
+.workbench-toolbar,
+.toolbar-left,
+.toolbar-right,
+.stats-strip,
+.site-footer,
+.sidebar-version,
+.preview-footer,
+.results-footer,
+.gremlin-panel-heading > div {
+  flex-wrap: wrap;
+}
+
+.sidebar-version,
+.preview-footer,
+.results-footer,
+.gremlin-switch strong,
+.gremlin-switch small,
+.card-footer > div {
+  white-space: normal;
+}
+
+.filter-tabs {
+  flex-wrap: wrap;
+}
+
+.chapter-search {
+  min-width: 140px;
+}
+
+.seed-control input {
+  width: 112px;
+}
+
+.gremlin-switches {
+  flex-wrap: wrap;
+}
+
+.gremlin-switch {
+  flex-basis: 90px;
+}
+
+.timeline-lane > span {
+  width: 72px;
+}
+
+.event-row {
+  min-height: 36px;
+}
+
+.event-row > span {
+  overflow-wrap: anywhere;
+}
+
+.event-row time {
+  white-space: nowrap;
+}
+
+/* Text-sized hit targets and clear non-text focus/control affordances. */
+.icon-button,
+.panel-heading .icon-button,
+.scrubber-row > .icon-button,
+.editor-icon-button,
+.inline-icon {
+  min-width: 28px;
+  min-height: 28px;
+  align-items: center;
+  justify-content: center;
+}
+
+.tiny-button,
+.preview-actions > button,
+.event-filters > button,
+.inspector-tabs > button,
+.solution-link {
+  min-height: 28px;
+}
+
+.icon-button,
+.card-arrow,
+.check-row > span:first-child,
+.passed .result-icon,
+.guide-step > .step-number {
+  color: #55713d;
+}
+
+.check-row.failed > span:first-child,
+.result-icon {
+  color: #94602e;
+}
+
+.gremlin-control-icon,
+.gremlin-switch:not(.on) .gremlin-control-icon {
+  color: #637e47;
+}
+
+.gremlin-control-icon.errors,
+.gremlin-control-icon.offline {
+  color: #94602e;
+}
+
+.gremlin-control-icon.reorder {
+  color: #80618d;
+}
+
+.gremlin-control-icon.duplicates {
+  color: #477575;
+}
+
+.switch-track {
+  background: #859476;
+}
+
+.gremlin-switch.on .switch-track {
+  background: #5f7b3d;
+}
+
+.task-checkbox,
+.form-label input {
+  border-color: #88997b;
+}
+
+.task-item.done .task-checkbox {
+  background: #5f7b3d;
+  border-color: #5f7b3d;
+}
+
+/* Keep the eight thin progress bars, with full-size link hit areas. */
+.progress-blocks {
+  grid-template-columns: repeat(auto-fit, minmax(24px, 1fr));
+}
+
+.progress-blocks > a,
+.progress-blocks > a.done,
+.progress-blocks > a:hover {
+  position: relative;
+  min-width: 24px;
+  height: 24px;
+  border-radius: 0;
+  background: transparent;
+}
+
+.progress-blocks > a::before {
+  content: '';
+  position: absolute;
+  inset: 8px 0 auto;
+  height: 7px;
+  border-radius: 2px;
+  background: #81966e;
+}
+
+.progress-blocks > a.done::before {
+  background: #c9df8e;
+}
+
+.progress-blocks > a:hover::before {
+  background: #b8d28e;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #4e6b32;
+  outline-offset: 3px;
+}
+
+.editor-panel button:focus-visible,
+.solution-file-tabs button:focus-visible,
+.progress-card a:focus-visible {
+  outline-color: #d4e9ac;
+}
+
+.code-editor:focus-within,
+.solution-editor:focus-within {
+  outline: 2px solid #d4e9ac;
+  outline-offset: -2px;
+}
+
+@media (max-width: 680px) {
+  .stats-strip > div {
+    flex-basis: calc(50% - 9px);
+  }
+
+  .gremlin-switch {
+    min-width: 0;
+  }
+
+  .history-row,
+  .progress-chapter-row {
+    flex-wrap: wrap;
+  }
+
+  .progress-chapter-row > div {
+    flex: 1;
+    min-width: 140px;
+  }
+}

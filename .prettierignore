@@ -1,0 +1,12 @@
+node_modules
+package-lock.json
+.next
+.next-*
+dist
+.test-runtime
+.qa
+test-results
+playwright-report
+apps/web/public/runtime
+docs/engine-validation.json
+apps/web/next-env.d.ts
